@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a34">
+  <meta name="description" content="LSTLKKC Football Christmas Cup 2026 聖誕足球盃：28位高中及初中球員組成四隊，7人制淘汰賽，每場15分鐘，90分鐘決出冠軍。">
+  <title>CHRISTMAS CUP 2026 | LSTLKKC FOOTBALL</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --navy: #071a34;
+      --navy-deep: #061429;
+      --navy-mid: #0d2645;
+      --navy-card: #112c4d;
+      --cream: #f7efe6;
+      --cream-dark: #ece2d5;
+      --red: #e25660;
+      --mint: #a4e3d1;
+      --gold: #e8c47b;
+      --white: #fffdf9;
+      --muted: #b9cadd;
+      --ink-muted: #5f6e81;
+      --outline-light: rgba(255, 255, 255, .16);
+      --container: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+    body { margin: 0; background: var(--navy); color: var(--white); font-family: Inter, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; line-height: 1.55; }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    button:disabled { cursor: not-allowed; opacity: .55; }
+    a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--mint); outline-offset: 4px; }
+    .wrap { width: min(100% - 52px, var(--container)); margin: 0 auto; }
+    .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); border: 0; white-space: nowrap; }
+    .smallcap { font-size: .67rem; font-weight: 850; letter-spacing: .2em; text-transform: uppercase; }
+    .eyebrow { color: var(--mint); }
+    .section-kicker { color: var(--red); }
+    .section-intro { display: flex; justify-content: space-between; align-items: end; gap: 34px; margin-bottom: 32px; }
+    .section-intro h2 { font-size: clamp(2rem, 4.2vw, 3.5rem); letter-spacing: -.065em; line-height: 1.18; margin: 11px 0 0; font-weight: 900; }
+    .section-intro > p { font-size: .89rem; line-height: 1.95; color: var(--muted); max-width: 355px; margin: 0 0 4px; }
+    section { padding: 92px 0; }
+    .on-light { background: var(--cream); color: var(--navy); }
+    .on-light .section-intro > p { color: var(--ink-muted); }
+    .muted { color: var(--muted); }
+
+    /* Header: navigation remains visible and scrollable on narrow screens. */
+    .site-header { position: sticky; top: 0; z-index: 20; background: rgba(5, 19, 39, .96); border-bottom: 1px solid var(--outline-light); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+    .navline { min-height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-size: .82rem; letter-spacing: .15em; font-weight: 900; white-space: nowrap; }
+    .brand b { color: var(--red); margin: 0 .45em; }
+    .site-nav { display: flex; align-items: center; flex-wrap: nowrap; gap: clamp(15px, 2.7vw, 36px); white-space: nowrap; }
+    .site-nav a { color: #c2d0df; font-size: .7rem; font-weight: 800; letter-spacing: .1em; padding: 10px 0; border-bottom: 2px solid transparent; transition: color .15s, border-color .15s; }
+    .site-nav a:hover, .site-nav a:focus-visible { color: var(--white); border-color: var(--red); }
+
+    /* Hero */
+    .hero { position: relative; isolation: isolate; background: radial-gradient(ellipse 60% 85% at 88% 45%, #264a69 0%, transparent 65%), linear-gradient(137deg, #112c4d 4%, #071a34 63%, #061329 100%); overflow: hidden; }
+    .hero::before { position: absolute; inset: 0; content: ""; background: repeating-linear-gradient(126deg, transparent 0 54px, rgba(255,255,255,.055) 55px, transparent 56px); opacity: .9; pointer-events: none; }
+    .hero::after { position: absolute; content: ""; width: 800px; height: 800px; border: 1px solid rgba(255,255,255,.08); border-radius: 50%; right: -320px; top: -260px; box-shadow: 0 0 0 80px rgba(255,255,255,.018), 0 0 0 160px rgba(255,255,255,.014); pointer-events: none; }
+    .hero-inner { position: relative; min-height: 584px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 20px; align-items: center; padding-block: 76px 85px; }
+    .hero-copy { position: relative; z-index: 2; }
+    .hero h1 { font-weight: 950; font-size: clamp(4.5rem, 8.7vw, 8.9rem); letter-spacing: -.09em; line-height: .9; margin: 24px 0 18px; }
+    .hero h1 span { display: block; white-space: nowrap; }
+    .hero h1 .red { color: var(--red); }
+    .hero h1 .year { letter-spacing: -.085em; }
+    .hero-cn { font-size: clamp(1.35rem, 2.65vw, 2.1rem); font-weight: 800; letter-spacing: .21em; margin-bottom: 22px; }
+    .hero-desc { color: #cad7e5; max-width: 525px; font-size: .96rem; line-height: 1.95; margin: 0; }
+    .hero-actions { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { padding: 12px 19px; border: 1px solid rgba(255,255,255,.4); border-radius: 6px; background: transparent; color: var(--white); font-size: .82rem; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 45px; transition: transform .18s ease, background .18s ease; }
+    .btn:hover { transform: translateY(-2px); background: rgba(255,255,255,.08); }
+    .btn.red { background: var(--red); border-color: var(--red); color: var(--navy-deep); }
+    .btn.red:hover { background: #f36c77; }
+    .hero-art { position: relative; z-index: 1; align-self: stretch; display: grid; place-items: center; min-width: 0; }
+    .hero-art svg { width: min(100%, 500px); height: auto; filter: drop-shadow(0 25px 40px rgba(0,0,0,.25)); opacity: .89; transform: rotate(-12deg); }
+    .hero-art .stamp { position: absolute; bottom: 14px; right: 2px; font-size: .7rem; line-height: 1.8; letter-spacing: .16em; text-align: right; color: #d2e0ed; font-weight: 800; }
+    .stats-bar { background: #0b2442; border-top: 1px solid var(--outline-light); border-bottom: 1px solid var(--outline-light); }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .stat { padding: 23px 14px; text-align: center; border-right: 1px solid var(--outline-light); }
+    .stat:last-child { border: 0; }
+    .stat strong { font-size: clamp(1.7rem, 3.4vw, 2.6rem); font-weight: 950; letter-spacing: -.06em; display: block; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .stat span { display: block; margin-top: 8px; color: #b8cadb; font-size: .65rem; letter-spacing: .15em; font-weight: 750; }
+
+    /* Squads */
+    .teams { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .team-card { --team: var(--red); position: relative; overflow: hidden; background: var(--navy-card); border: 1px solid var(--outline-light); border-radius: 13px; padding: 27px 25px 24px; }
+    .team-card::before { content: ""; position: absolute; height: 5px; left: 0; right: 0; top: 0; background: var(--team); }
+    .team-b { --team: var(--mint); }
+    .team-c { --team: var(--gold); }
+    .team-meta { color: #b4c6d9; }
+    .team-head { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 12px; }
+    .team-letter { font-size: clamp(3.6rem, 5.5vw, 5.4rem); line-height: 1; font-weight: 950; letter-spacing: -.08em; }
+    .team-person { font-weight: 850; font-size: 1.05rem; }
+    .team-card .bench { margin: 8px 0 22px; color: #c3d1e1; font-size: .82rem; }
+    .ratio-label { display: flex; justify-content: space-between; font-size: .78rem; font-weight: 750; margin-bottom: 9px; gap: 8px; }
+    .ratio-label .jr { color: var(--mint); }
+    .ratio { height: 9px; background: var(--mint); overflow: hidden; border-radius: 99px; display: flex; }
+    .ratio .high { background: var(--team); }
+    .team-card .subline { display: flex; justify-content: space-between; gap: 8px; margin-top: 18px; padding-top: 15px; border-top: 1px solid var(--outline-light); color: #c6d5e4; font-size: .76rem; }
+    .team-note { border: 1px solid var(--outline-light); border-left: 3px solid var(--mint); padding: 16px 20px; margin-top: 18px; border-radius: 4px 8px 8px 4px; background: rgba(255,255,255,.035); color: #cbd8e5; font-size: .83rem; line-height: 1.9; }
+
+    /* Matchday schedule */
+    .fixtures-layout { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); gap: 22px; align-items: stretch; }
+    .tournament-graphic { background: var(--navy); color: var(--white); border-radius: 13px; overflow: hidden; min-height: 360px; padding: 24px 24px 17px; position: relative; }
+    .tournament-graphic::after { content: ""; position: absolute; width: 240px; height: 240px; border-radius: 100%; border: 1px solid rgba(255,255,255,.06); left: -85px; bottom: -135px; pointer-events: none; }
+    .tournament-graphic .top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .tournament-graphic .top b { font-size: .68rem; letter-spacing: .17em; }
+    .tournament-graphic .top span { color: var(--mint); font-size: .68rem; font-weight: 900; }
+    .triangle { display: block; width: 100%; max-width: 520px; height: auto; margin: 2px auto 0; }
+    .graphic-caption { color: #b9ccde; font-size: .73rem; letter-spacing: .04em; text-align: center; margin: -5px 0 0; }
+    .fixture-stack { display: grid; gap: 11px; }
+    .fixture { border: 1px solid #d8d2c9; background: #fffdf9; border-radius: 11px; padding: 20px 22px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; }
+    .fixture-meta { display: flex; align-items: center; gap: 14px; font-weight: 850; color: #a03545; font-size: .7rem; letter-spacing: .13em; }
+    .fixture-meta span:last-child { color: var(--ink-muted); }
+    .fixture-title { font-size: clamp(1.45rem, 2.3vw, 2.08rem); line-height: 1.2; letter-spacing: -.055em; font-weight: 950; margin: 12px 0 0; }
+    .fixture-title i { color: #78899e; font-style: normal; font-size: .72em; margin: 0 .25em; }
+    .fixture-duration { justify-self: end; align-self: center; background: #f0e8db; font-size: .77rem; white-space: nowrap; padding: 9px 11px; border-radius: 6px; font-weight: 900; }
+    .schedule-title { margin: 34px 0 16px; display: flex; align-items: center; gap: 12px; font-weight: 900; font-size: 1.07rem; }
+    .schedule-title::after { content: ""; height: 1px; background: #d6ccc0; flex: 1; }
+    .timeline { display: grid; grid-template-columns: 1.15fr 2.55fr .8fr 2.55fr .8fr 2.55fr 1.65fr; gap: 5px; }
+    .time-slot { min-width: 0; }
+    .time-slot .bar { height: 9px; border-radius: 3px; background: #c4c9cf; }
+    .time-slot.game .bar { background: #163d67; }
+    .time-slot.award .bar { background: var(--red); }
+    .time-slot strong { display: block; font-size: .69rem; margin-top: 10px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .time-slot span { display: block; font-size: .68rem; line-height: 1.5; color: #647286; margin-top: 3px; }
+    .time-slot.game span { color: #123b68; font-weight: 750; }
+    .schedule-footnote { color: #526477; margin: 20px 0 0; font-size: .81rem; line-height: 1.85; }
+
+    /* Rules */
+    .rules-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    .rule-card { background: var(--navy-card); border: 1px solid var(--outline-light); border-radius: 11px; padding: 22px 21px 24px; }
+    .rule-card .number { font-size: .7rem; color: var(--red); font-weight: 900; letter-spacing: .14em; }
+    .rule-card .visual { margin: 25px 0 12px; color: var(--mint); font-size: clamp(2.1rem, 3vw, 2.75rem); font-weight: 950; line-height: 1; letter-spacing: -.07em; }
+    .rule-card h3 { margin: 0 0 9px; font-size: 1.05rem; font-weight: 850; }
+    .rule-card p { margin: 0; font-size: .81rem; color: #bed0df; line-height: 1.9; }
+    .rotation-panel { display: grid; grid-template-columns: 1fr 1.07fr; gap: 24px; margin-top: 20px; padding: 27px; border: 1px solid var(--outline-light); border-radius: 12px; background: #0b2341; }
+    .rotation-panel h3 { font-size: 1.25rem; font-weight: 900; margin: 10px 0 8px; }
+    .rotation-panel p { color: #c6d4e3; font-size: .83rem; line-height: 1.9; margin: 0; }
+    .rotation-diagram { align-self: center; }
+    .rotation-label { display: flex; justify-content: space-between; color: #bacbdc; font-size: .74rem; font-weight: 850; margin-bottom: 12px; }
+    .rotation-track { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; overflow: hidden; }
+    .rotation-phase { padding: 17px 12px; text-align: center; font-size: .79rem; font-weight: 800; background: #1e3e60; }
+    .rotation-phase:last-child { background: #23645b; }
+    .rotation-phase b { display: block; font-size: 1.7rem; line-height: 1.25; letter-spacing: -.05em; }
+    .rotation-phase span { display: block; color: #cde5db; font-size: .7rem; margin-top: 5px; }
+    .rule-warning { margin: 15px 0 0; padding: 15px 20px; color: #cad7e4; background: rgba(255,255,255,.05); border-left: 3px solid var(--red); font-size: .79rem; line-height: 1.9; }
+
+    /* Rankings */
+    .point-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .point-tile { border: 1px solid #dad1c7; background: #fffdf9; border-radius: 10px; padding: 19px 22px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .point-tile span { font-size: .82rem; color: #52677a; font-weight: 850; }
+    .point-tile strong { color: var(--navy); font-size: 2.2rem; font-weight: 950; line-height: 1; }
+    .point-tile:first-child strong { color: #b23d49; }
+    .points-layout { display: grid; grid-template-columns: 1.25fr .75fr; gap: 25px; align-items: start; margin-top: 25px; }
+    .standings-panel { background: var(--navy); color: var(--white); border-radius: 12px; overflow: hidden; }
+    .standings-heading { padding: 20px 22px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .standings-heading h3 { font-size: 1.14rem; margin: 0; }
+    .tag { display: inline-flex; align-items: center; padding: 5px 9px; border: 1px solid rgba(255,255,255,.32); border-radius: 99px; font-size: .63rem; color: #ccdae6; letter-spacing: .06em; font-weight: 850; white-space: nowrap; }
+    .standings-scroll { overflow-x: auto; }
+    .standings { width: 100%; border-collapse: collapse; min-width: 360px; font-variant-numeric: tabular-nums; }
+    .standings th, .standings td { padding: 13px 12px; text-align: center; border-bottom: 1px solid rgba(255,255,255,.12); }
+    .standings th { font-size: .68rem; letter-spacing: .08em; color: #b7c9da; font-weight: 800; }
+    .standings td { font-weight: 800; font-size: .88rem; color: var(--white); }
+    .standings th:nth-child(2), .standings td:nth-child(2) { text-align: left; }
+    .standings td:last-child { color: var(--mint); font-size: 1.05rem; }
+    .standings tbody tr:last-child td { border-bottom: 0; }
+    .standing-note { font-size: .72rem; color: #c5d2df; padding: 12px 22px 19px; margin: 0; line-height: 1.85; }
+    .tie-panel { padding: 23px; border: 1px solid #d6cbbf; border-radius: 12px; background: rgba(255,255,255,.38); }
+    .tie-panel h3 { margin: 0 0 12px; font-size: 1.13rem; }
+    .tie-panel ol { color: #3d5063; padding-left: 22px; margin: 0; font-size: .82rem; line-height: 2; }
+    .tie-panel p { color: #617181; font-size: .75rem; line-height: 1.9; margin: 13px 0 0; }
+    .score-editor { margin-top: 18px; padding: 0; background: rgba(255,255,255,.43); border: 1px solid #d6cbbf; border-radius: 10px; }
+    .score-editor summary { cursor: pointer; padding: 17px 21px; font-size: .88rem; font-weight: 850; }
+    .score-editor summary::marker { color: #b23d49; }
+    .score-editor-inner { padding: 0 21px 20px; }
+    .score-editor-inner p { margin: 0 0 15px; font-size: .76rem; color: #53677c; line-height: 1.8; }
+    .score-inputs { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+    .score-box { background: #fffdfa; border: 1px solid #ddd2c6; border-radius: 9px; padding: 14px; }
+    .score-box label { display: block; color: #5c6b7d; font-size: .67rem; font-weight: 850; letter-spacing: .08em; margin-bottom: 10px; }
+    .score-box .score-fixture { display: grid; grid-template-columns: minmax(0,1fr) 1fr auto 1fr minmax(0,1fr); align-items: center; gap: 6px; }
+    .score-box .score-fixture span { font-weight: 850; font-size: .83rem; text-align: center; }
+    .score-box .score-fixture em { font-style: normal; color: #8190a0; }
+    .score-box input { width: 100%; min-width: 0; border: 1px solid #b9bfc7; border-radius: 5px; background: white; color: #0e2846; text-align: center; padding: 9px 3px; font-size: 1rem; font-weight: 900; font-variant-numeric: tabular-nums; }
+    .editor-bottom { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 13px; }
+    .editor-status { font-size: .72rem; color: #5a6b7d; }
+    .clear-button { background: transparent; border: 1px solid #bdabb0; border-radius: 6px; padding: 8px 12px; color: #8e3140; font-weight: 850; font-size: .72rem; }
+    .awards-head { margin: 44px 0 15px; }
+    .awards { display: flex; flex-wrap: wrap; gap: 10px; }
+    .award { color: #1b3955; background: rgba(255,255,255,.5); padding: 11px 15px; border: 1px solid #d1c5bb; border-radius: 6px; font-size: .75rem; font-weight: 850; letter-spacing: .02em; }
+    .award b { margin-right: 8px; color: #b04450; }
+
+    /* Footer and timer */
+    footer { padding: 38px 0; background: #061429; border-top: 1px solid var(--outline-light); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-inner strong { font-size: .74rem; letter-spacing: .11em; }
+    .footer-inner span { color: #a9bccf; font-size: .69rem; letter-spacing: .1em; }
+    .timer-fab { position: fixed; right: 20px; bottom: 20px; z-index: 25; background: var(--red); color: #061429; border: 0; border-radius: 100px; box-shadow: 0 10px 35px rgba(0,0,0,.33); font-size: .76rem; font-weight: 950; letter-spacing: .05em; padding: 13px 19px; transition: transform .18s; }
+    .timer-fab:hover { transform: translateY(-3px); }
+    .fab-mobile { display: none; }
+    .timer-panel { position: fixed; z-index: 30; bottom: 20px; right: 20px; width: min(360px, calc(100vw - 32px)); background: #fffdf8; border: 1px solid #dcd4c8; color: var(--navy); border-radius: 15px; padding: 20px; box-shadow: 0 20px 65px rgba(0,0,0,.4); }
+    .timer-panel[hidden] { display: none; }
+    .timer-panel-head { display: flex; justify-content: space-between; align-items: center; }
+    .timer-panel-head .smallcap { color: #5d7288; }
+    .timer-close { border: 0; background: #eee6dc; color: var(--navy); border-radius: 6px; width: 34px; height: 34px; font-size: 1.3rem; line-height: 1; }
+    .timer-clock { font-size: clamp(3.6rem, 15vw, 5.5rem); font-weight: 950; letter-spacing: -.075em; font-variant-numeric: tabular-nums; line-height: 1.25; padding: 10px 0 3px; }
+    .timer-clock.timeup { color: #bd3447; }
+    .timer-progress { height: 6px; background: #e3dbd2; border-radius: 100px; overflow: hidden; margin: 6px 0 18px; }
+    .timer-progress > div { height: 100%; width: 100%; background: #1b6b5e; transition: width .25s linear; }
+    .timer-buttons { display: flex; gap: 8px; }
+    .timer-buttons button { flex: 1; border: 1px solid var(--navy); background: var(--navy); color: white; border-radius: 7px; padding: 11px; font-size: .86rem; font-weight: 850; }
+    .timer-buttons button:last-child { background: transparent; color: var(--navy); }
+    .timer-hint { font-size: .69rem; color: #617286; line-height: 1.7; margin: 12px 0 0; }
+    .timer-notice { color: #b13245; font-size: .8rem; font-weight: 850; min-height: 20px; margin: 6px 0 0; }
+
+    @media (max-width: 1000px) {
+      .hero-inner { grid-template-columns: 1.2fr .8fr; min-height: 535px; }
+      .hero-art svg { opacity: .6; }
+      .rules-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .fixtures-layout { grid-template-columns: 1fr 1fr; }
+      .fixture { padding: 16px; }
+      .fixture-title { font-size: 1.45rem; }
+      .score-inputs { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 700px) {
+      html { scroll-padding-top: 125px; }
+      .wrap { width: min(100% - 32px, var(--container)); }
+      .navline { flex-direction: column; align-items: stretch; gap: 2px; padding-top: 12px; min-height: auto; }
+      .brand { font-size: .72rem; padding: 0 0 5px; }
+      .site-nav { gap: 9px; justify-content: space-between; width: 100%; max-width: 100%; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 1px; }
+      .nav-en { display: none; }
+      .fab-desktop { display: none; }
+      .fab-mobile { display: inline; }
+      .timer-fab { padding: 10px 13px; font-size: .71rem; }
+      .standings { min-width: 0; }
+      .standings th, .standings td { padding: 13px 7px; }
+      .standings th:nth-child(4), .standings td:nth-child(4), .standings th:nth-child(5), .standings td:nth-child(5), .standings th:nth-child(6), .standings td:nth-child(6) { display: none; }
+      .site-nav::-webkit-scrollbar { display: none; }
+      .site-nav a { font-size: .68rem; padding: 10px 0 12px; flex: 0 0 auto; }
+      section { padding: 65px 0; }
+      .section-intro { display: block; margin-bottom: 24px; }
+      .section-intro > p { margin-top: 12px; max-width: 520px; }
+      .hero-inner { display: block; min-height: 575px; padding-block: 65px 80px; }
+      .hero h1 { font-size: clamp(3.5rem, 13vw, 5.4rem); margin-top: 22px; }
+      .hero-art { position: absolute; inset: 2% -32% 0 30%; opacity: .29; z-index: 0; pointer-events: none; }
+      .hero-art svg { width: 100%; opacity: .92; }
+      .hero-art .stamp { display: none; }
+      .hero-cn { letter-spacing: .15em; }
+      .hero-desc { max-width: 500px; }
+      .stats-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid var(--outline-light); }
+      .stat { padding: 20px 12px; }
+      .teams { grid-template-columns: 1fr; }
+      .team-card { padding: 23px; }
+      .team-letter { font-size: 4.4rem; }
+      .fixtures-layout { grid-template-columns: 1fr; }
+      .tournament-graphic { min-height: 0; }
+      .triangle { max-width: 410px; }
+      .fixture-title { font-size: clamp(1.5rem, 5vw, 2rem); }
+      .timeline { grid-template-columns: 1fr; gap: 8px; }
+      .time-slot { display: grid; grid-template-columns: 10px 76px 1fr; align-items: center; gap: 12px; min-height: 38px; }
+      .time-slot .bar { width: 8px; height: 100%; min-height: 33px; }
+      .time-slot strong, .time-slot span { margin: 0; }
+      .time-slot strong { font-size: .74rem; }
+      .time-slot span { font-size: .8rem; }
+      .rotation-panel { grid-template-columns: 1fr; }
+      .points-layout { grid-template-columns: 1fr; }
+      .point-tile { padding: 15px; }
+      .point-tile strong { font-size: 2rem; }
+      .footer-inner { display: block; }
+      .footer-inner span { display: block; margin-top: 9px; }
+    }
+    @media (max-width: 390px) {
+      .hero-inner { min-height: 600px; }
+      .hero h1 { font-size: clamp(3rem, 12.8vw, 3.8rem); }
+      .hero-actions .btn { width: 100%; }
+      .hero-cn { font-size: 1.36rem; }
+      .rules-grid { grid-template-columns: 1fr; }
+      .point-tiles { gap: 7px; }
+      .point-tile { display: block; padding: 13px 11px; }
+      .point-tile span { font-size: .7rem; display: block; }
+      .point-tile strong { display: block; margin-top: 8px; }
+      .tournament-graphic { padding: 15px 10px; }
+      .graphic-caption { font-size: .66rem; }
+      .fixture { padding: 15px 12px; }
+      .fixture-duration { padding: 8px; }
+      .rotation-panel { padding: 19px; }
+      .timer-fab { bottom: 12px; right: 12px; }
+      .timer-panel { bottom: 8px; right: 8px; width: calc(100vw - 16px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  
+.draw-actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.teams{grid-template-columns:repeat(4,minmax(0,1fr))}.team-d{--team:#9ebaf2}.team-card{padding:22px 17px}.roster-list{list-style:none;padding:0;margin:18px 0 0}.roster-list li{display:flex;gap:10px;align-items:center;border-top:1px solid var(--outline-light);padding:9px 0;font-size:.9rem}.classcode{font-size:.75rem;color:var(--mint);min-width:29px;font-weight:800}.draw-status{color:var(--mint);font-size:.85rem;min-height:1.5em}.pool{margin-top:22px;border:1px solid var(--outline-light);border-radius:10px;padding:16px}.pool summary{cursor:pointer;font-weight:800}.pool-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 18px;margin-top:16px}.pool-grid span{font-size:.85rem}.fixture-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.fixture{padding:22px;border:1px solid #c9c2b8;border-radius:10px;background:#fffaf3}.fixture h3{margin:8px 0}.fixture p{margin:8px 0;color:#43536a}.timeline-new{margin-top:25px;border-top:1px solid #c9c2b8}.timeline-new div{display:grid;grid-template-columns:95px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid #c9c2b8}.timeline-new b{font-variant-numeric:tabular-nums}.result-fields{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.result-fields input{width:65px;padding:9px;border:1px solid #a1a8b0;background:white;color:#071a34;border-radius:5px}.result-fields select{max-width:100%;font:inherit;padding:8px;background:white;color:#071a34;border:1px solid #a1a8b0;border-radius:5px}.on-light .btn{color:#071a34;border-color:#8a94a0}.result-note{color:#43536a;font-size:.86rem}.champion{font-size:1.4rem;font-weight:900;margin-top:20px}.team-note{overflow-wrap:anywhere}@media(max-width:850px){.teams,.pool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.teams,.fixture-grid{grid-template-columns:1fr}.pool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.timeline-new div{grid-template-columns:75px 1fr}.team-card{padding:20px}.draw-actions .btn{flex:1 1 130px}}@media print{.site-header,.hero,.stats-bar,.timer-fab,.timer-panel,.draw-actions,.pool,footer,#schedule,#rules,#points{display:none!important}#teams{padding:0;color:black;background:white}.team-card{background:white;color:black;border:1px solid #777}.roster-list li{color:black;border-color:#ccc}.classcode,.team-meta,.team-note,.draw-status,.team-card .bench{color:black}.teams{grid-template-columns:repeat(2,1fr)}.team-card{break-inside:avoid}}
+ .stat-panel,.stat-grid{display:grid;gap:14px;margin:20px 0}.stat-panel{grid-template-columns:repeat(3,minmax(0,1fr))}.stat-panel label,.stat-grid label{display:grid;gap:7px}.stat-panel select,.stat-grid select{width:100%;padding:10px;background:#fff;color:#142b47;border-radius:6px;border:1px solid #aaa;font:inherit}.stat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.stat-panel #goalLog,.stat-panel #statStatus{grid-column:1/-1}.stat-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #8995a555}.stat-row button{flex-shrink:0}@media(max-width:650px){.stat-panel,.stat-grid{grid-template-columns:1fr}} </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap navline">
+      <a class="brand" href="#top" aria-label="返回 Christmas Cup 2026 首頁">LSTLKKC <b>／</b> FOOTBALL</a>
+      <nav class="site-nav" aria-label="網頁主要導覽">
+        <a href="#teams"><span class="nav-en">DRAW </span>抽籤</a>
+        <a href="#schedule"><span class="nav-en">SCHEDULE </span>賽程</a>
+        <a href="#rules"><span class="nav-en">RULES </span>規則</a>
+        <a href="#points"><span class="nav-en">RESULTS </span>賽果</a><a href="#stats">獎項</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="smallcap eyebrow">ONE SQUAD. FOUR TEAMS. ONE CUP.</div>
+          <h1><span>CHRISTMAS</span><span class="red">CUP <span class="year" style="display:inline">2026.</span></span></h1>
+          <div class="hero-cn">聖誕足球盃</div>
+          <p class="hero-desc">打破年級界限，重新組隊。12名高中球員與16名初中球員混合出戰，在中山紀念公園人造草地足球場展開90分鐘四隊盃賽。這一次，我們既是隊友，也是對手。</p>
+          <div class="hero-actions">
+            <a class="btn red" href="#schedule">查看正式賽程 <span aria-hidden="true">↘</span></a>
+            <a class="btn" href="#teams">進行分組抽籤 <span aria-hidden="true">→</span></a>
+            <button class="btn" id="heroTimer" type="button">開啟比賽計時器 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="ballSurface" cx="38%" cy="29%" r="73%"><stop offset="0" stop-color="#edf3f4" stop-opacity=".98"/><stop offset=".55" stop-color="#a5b8c7" stop-opacity=".95"/><stop offset="1" stop-color="#3a5974" stop-opacity=".85"/></radialGradient>
+              <clipPath id="ballClip"><circle cx="250" cy="250" r="171"/></clipPath>
+            </defs>
+            <circle cx="250" cy="250" r="219" stroke="#b4c9d7" stroke-opacity=".18" fill="none" stroke-width="1"/>
+            <circle cx="250" cy="250" r="195" stroke="#b4c9d7" stroke-opacity=".22" fill="none" stroke-width="1" stroke-dasharray="3 9"/>
+            <circle cx="250" cy="250" r="171" fill="url(#ballSurface)" stroke="#e4edf0" stroke-opacity=".8" stroke-width="2"/>
+            <g clip-path="url(#ballClip)" stroke="#263f55" stroke-width="8" stroke-linejoin="round">
+              <path d="M218 181 L286 181 L326 244 L284 306 L211 305 L172 246 Z" fill="#172d42"/>
+              <path d="M218 181 L197 110 L254 65 L319 103 L286 181Z" fill="#e2ebec"/>
+              <path d="M326 244 L401 215 L445 265 L399 326 L284 306Z" fill="#e3eaec"/>
+              <path d="M211 305 L284 306 L307 383 L251 449 L188 385Z" fill="#dee8e9"/>
+              <path d="M172 246 L211 305 L188 385 L106 356 L87 282Z" fill="#e4eced"/>
+              <path d="M172 246 L87 282 L69 208 L127 150 L218 181Z" fill="#d7e1e7"/>
+              <path d="M218 181 L127 150 L149 88 L197 110Z" fill="#18364e"/>
+              <path d="M286 181 L319 103 L384 124 L401 215 L326 244Z" fill="#19364b"/>
+              <path d="M284 306 L399 326 L369 402 L307 383Z" fill="#263b51"/>
+              <path d="M188 385 L251 449 L178 466 L106 356Z" fill="#213d55"/>
+              <path d="M87 282 L69 208 L53 255 L70 338Z" fill="#203a50"/>
+            </g>
+            <circle cx="250" cy="250" r="171" fill="none" stroke="#f7fafc" stroke-opacity=".36" stroke-width="5"/>
+            <path d="M111 145 Q226 64 340 119" fill="none" stroke="white" stroke-width="15" stroke-linecap="round" opacity=".13"/>
+            <text x="385" y="440" font-size="30" font-weight="900" letter-spacing="4" fill="#a6c4d5">7 V 7</text>
+          </svg>
+          <div class="stamp">LSTLKKC FOOTBALL<br>CHRISTMAS EDITION / 26</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats-bar" aria-label="賽事概要">
+      <div class="wrap stats-grid">
+        <div class="stat"><strong>28</strong><span>PLAYERS / 參賽球員</span></div>
+        <div class="stat"><strong>04</strong><span>MIXED TEAMS / 混合球隊</span></div>
+        <div class="stat"><strong>7v7</strong><span>SMALL-SIDE / 7人制</span></div>
+        <div class="stat"><strong>90′</strong><span>EVENT TIME / 活動時間</span></div>
+      </div>
+    </div>
+
+<section id="teams"><div class="wrap"><div class="section-intro"><div><div class="smallcap section-kicker">01 / LIVE DRAW</div><h2>四隊，公平抽籤。</h2></div><p>28名球員按年級分層抽籤。每隊7人，固定4初中、3高中，並兼顧各級分布。</p></div><div class="draw-actions"><button class="btn red" id="drawBtn">開始抽籤</button><button class="btn" id="lockBtn" disabled>鎖定分組</button><button class="btn" id="copyBtn" disabled>複製名單</button><button class="btn" id="printBtn" disabled>列印分組</button></div><p id="drawStatus" class="draw-status" role="status">尚未抽籤。可在確認結果後鎖定。</p><div class="teams"><article class="team-card team-a"><div class="smallcap team-meta">SQUAD / A</div><div class="team-head"><div class="team-letter">A</div><div class="team-person">7 PLAYERS</div></div><p class="bench">4 初中 · 3 高中</p><div class="ratio-label"><span>高中 3</span><span class="jr">初中 4</span></div><div class="ratio"><div class="high" style="width:42.857%"></div></div><ul class="roster-list" id="teamA"><li>等待抽籤</li></ul></article><article class="team-card team-b"><div class="smallcap team-meta">SQUAD / B</div><div class="team-head"><div class="team-letter">B</div><div class="team-person">7 PLAYERS</div></div><p class="bench">4 初中 · 3 高中</p><div class="ratio-label"><span>高中 3</span><span class="jr">初中 4</span></div><div class="ratio"><div class="high" style="width:42.857%"></div></div><ul class="roster-list" id="teamB"><li>等待抽籤</li></ul></article><article class="team-card team-c"><div class="smallcap team-meta">SQUAD / C</div><div class="team-head"><div class="team-letter">C</div><div class="team-person">7 PLAYERS</div></div><p class="bench">4 初中 · 3 高中</p><div class="ratio-label"><span>高中 3</span><span class="jr">初中 4</span></div><div class="ratio"><div class="high" style="width:42.857%"></div></div><ul class="roster-list" id="teamC"><li>等待抽籤</li></ul></article><article class="team-card team-d"><div class="smallcap team-meta">SQUAD / D</div><div class="team-head"><div class="team-letter">D</div><div class="team-person">7 PLAYERS</div></div><p class="bench">4 初中 · 3 高中</p><div class="ratio-label"><span>高中 3</span><span class="jr">初中 4</span></div><div class="ratio"><div class="high" style="width:42.857%"></div></div><ul class="roster-list" id="teamD"><li>等待抽籤</li></ul></article></div><div class="team-note">抽籤規則：每隊中一1–2人、中二1–2人、中三1–2人；每隊中五2人，另配1名中四或中六球員。每隊必須恰好有1名守門員（黃思睿、麥峻榮、王森、許洛）。球員實力及其他位置仍由教練在鎖定前核對。名單與結果只在本機使用，請勿公開發布含學生姓名的版本。</div><details class="pool"><summary>查看全部28名參賽球員</summary><div class="pool-grid"><span><b class="classcode">1A</b> 彭俊榮</span><span><b class="classcode">1A</b> 周孝仁</span><span><b class="classcode">1A</b> 黃承駿</span><span><b class="classcode">1A</b> 林俊穎</span><span><b class="classcode">1A</b> 楊金霖</span><span><b class="classcode">1B</b> 雷皓然</span><span><b class="classcode">2A</b> 陳梓健</span><span><b class="classcode">2A</b> 洪昊哲</span><span><b class="classcode">2A</b> 戴子銘</span><span><b class="classcode">2D</b> 羅浩謙</span><span><b class="classcode">2D</b> 黃思睿 · GK</span><span><b class="classcode">3B</b> 郭浩旋</span><span><b class="classcode">3C</b> 劉傳桸</span><span><b class="classcode">3D</b> 麥峻榮 · GK</span><span><b class="classcode">3D</b> 梅家豪</span><span><b class="classcode">3D</b> 周梓齊</span><span><b class="classcode">4B</b> 劉伯誠</span><span><b class="classcode">4D</b> 麥峻漙</span><span><b class="classcode">5A</b> 王森 · GK</span><span><b class="classcode">5A</b> 雷浩琪</span><span><b class="classcode">5A</b> 劉檸愷</span><span><b class="classcode">5B</b> 羅英龍</span><span><b class="classcode">5B</b> 許洛 · GK</span><span><b class="classcode">5B</b> 劉裕熙</span><span><b class="classcode">5D</b> 蔡銘鎧</span><span><b class="classcode">5D</b> 石𣿰林</span><span><b class="classcode">6D</b> Rashy</span><span><b class="classcode">6D</b> Eric</span></div></details></div></section>
+<section class="on-light" id="schedule"><div class="wrap"><div class="section-intro"><div><div class="smallcap section-kicker">02 / MATCHDAY</div><h2>四場對決，一個冠軍。</h2></div><p>中山紀念公園人造草地足球場 · 7人制 · 每隊兩場 · 每場15分鐘。</p></div><div class="draw-actions"><button class="btn red" id="matchDraw">抽籤決定對賽</button></div><p id="matchStatus" role="status"></p><div class="fixture-grid"><article class="fixture"><div class="smallcap section-kicker">MATCH 01 / 15 MIN</div><h3>準決賽一</h3><p><span id="fixture0">待抽籤</span></p></article><article class="fixture"><div class="smallcap section-kicker">MATCH 02 / 15 MIN</div><h3>準決賽二</h3><p><span id="fixture1">待抽籤</span></p></article><article class="fixture"><div class="smallcap section-kicker">MATCH 03 / 15 MIN</div><h3>季軍戰</h3><p>兩場準決賽負方</p></article><article class="fixture"><div class="smallcap section-kicker">MATCH 04 / 15 MIN</div><h3>冠軍決賽</h3><p>兩場準決賽勝方</p></article></div><div class="timeline-new"><div><b>00–10′</b><span>集合及熱身</span></div><div><b>10–25′</b><span>準決賽一｜<span id="timeline0">待抽籤</span></span></div><div><b>25–30′</b><span>換場／射罰球決勝緩衝</span></div><div><b>30–45′</b><span>準決賽二｜<span id="timeline1">待抽籤</span></span></div><div><b>45–50′</b><span>換場／射罰球決勝緩衝</span></div><div><b>50–65′</b><span>季軍戰</span></div><div><b>65–70′</b><span>換場／射罰球決勝緩衝</span></div><div><b>70–85′</b><span>冠軍決賽</span></div><div><b>85–90′</b><span>決勝、頒獎及合照</span></div></div><p class="result-note">建議提早完成充分熱身；場內10分鐘只作最後準備。決勝時間包含在換場緩衝內。</p></div></section>
+<section id="rules"><div class="wrap"><div class="section-intro"><div><div class="smallcap section-kicker">03 / OFFICIAL RULES</div><h2>競爭，也要公平。</h2></div><p>每隊7人，包含守門員；正常情況下人人上陣兩場共30分鐘。</p></div><div class="rules-grid"><article class="rule-card"><div class="number">RULE 01</div><div class="visual">7v7</div><h3>七人制淘汰賽</h3><p>準決賽勝方入決賽，負方踢季軍戰。</p></article><article class="rule-card"><div class="number">RULE 02</div><div class="visual">15′</div><h3>每場15分鐘</h3><p>不停錶，不設中場及加時。以球證計時為準。</p></article><article class="rule-card"><div class="number">RULE 03</div><div class="visual">4+3</div><h3>高中初中混合</h3><p>每隊4初中及3高中，沒有固定後備。</p></article><article class="rule-card"><div class="number">RULE 04</div><div class="visual">30′</div><h3>公平上陣</h3><p>正常情況每人踢足兩場；傷患或不適立即離場。</p></article></div><div class="team-note">打和：各隊由2名初中及1名高中球員進行三輪罰球點球，仍和則突然死亡；每場決勝以3分鐘為上限，仍未決出則由主辦方公開抽籤。此為建議補充規則，須賽前確認。禁止危險鏟截；傷患由教練統一安排中立借將，無合適人選時可協調雙方減員，不強迫傷者繼續。</div></div></section>
+<section class="on-light" id="points"><div class="wrap"><div class="section-intro"><div><div class="smallcap section-kicker">04 / ROAD TO THE CUP</div><h2>冠軍之路。</h2></div><p>輸入賽果，自動安排季軍戰及決賽。打和時手動選擇決勝勝方。</p></div><div class="fixture-grid" id="results"></div><div id="champion" class="champion" role="status">等待賽果</div><div class="draw-actions"><button class="btn" id="resetResults">清除賽果</button></div><p class="result-note">賽果僅供本機記錄，不會同步給其他裝置。</p><div class="awards-head smallcap section-kicker">SPECIAL AWARDS / 特別獎項</div><div class="awards"><div class="award"><b>01</b> CHRISTMAS CUP CHAMPION</div><div class="award"><b>02</b> PLAYER OF THE TOURNAMENT</div><div class="award"><b>03</b> BEST YOUNG PLAYER</div><div class="award"><b>04</b> BEST TEAM SPIRIT</div></div></div></section><section id="stats"><div class="wrap"><div class="section-intro"><div><div class="smallcap section-kicker">05 / PLAYER AWARDS</div><h2>每一個精彩瞬間。</h2></div><p>記錄正式比賽入球及助攻，不包括互射點球。最佳球員由教練選出。</p></div><div class="stat-panel"><label>場次<select id="statMatch"></select></label><label>入球球員<select id="scorer"></select></label><label>助攻球員<select id="assist"></select></label><button class="btn red" id="addGoal">記錄入球</button><p id="statStatus" role="status"></p><div id="goalLog"></div></div><div class="stat-grid"><article class="rule-card"><h3>神射手</h3><div id="goalRank"></div></article><article class="rule-card"><h3>助攻王</h3><div id="assistRank"></div></article><article class="rule-card"><h3>賽事最佳球員</h3><label>全賽事 MVP<select id="mvp"></select></label><div id="mvpName"></div><label>單場最佳球員<select id="motm"></select></label></article></div><p>同分並列；未有紀錄不產生得獎者。入球紀錄不會自動覆蓋官方比分，請核對兩者。所有紀錄僅儲存於本機。</p><button class="btn" id="exportStats">下載賽事紀錄</button></div></section>  </main>
+
+  <footer><div class="wrap footer-inner"><strong>LSTLKKC FOOTBALL　／　CHRISTMAS CUP 2026</strong><span>ONE SQUAD. FOUR TEAMS. ONE CUP.</span></div></footer>
+
+  <button class="timer-fab" id="timerLaunch" type="button" aria-controls="timerPanel" aria-expanded="false">◷ &nbsp; <span class="fab-desktop">15′ MATCH TIMER</span><span class="fab-mobile">15′ 計時</span></button>
+  <aside class="timer-panel" id="timerPanel" role="dialog" aria-label="15分鐘比賽計時器" aria-modal="false" hidden>
+    <div class="timer-panel-head"><span class="smallcap">MATCH TIMER / 15 MIN</span><button class="timer-close" type="button" id="timerClose" aria-label="關閉計時器">×</button></div>
+    <div class="timer-clock" id="timerClock" aria-label="剩餘時間15分00秒">15:00</div>
+    <div class="timer-progress" aria-hidden="true"><div id="timerProgress"></div></div>
+    <div class="timer-buttons"><button type="button" id="timerStartPause">開始</button><button type="button" id="timerReset">重設</button></div>
+    <p class="timer-notice" id="timerNotice" role="status" aria-live="polite"></p>
+    <p class="timer-hint">以實際經過時間計算，切換手機畫面後亦會校正顯示。計時器只供輔助，正式比賽以球證計時為準。</p>
+  </aside>
+
+  <script>
+    (() => {
+      'use strict';
+      // Real elapsed-time countdown, robust when the tab is backgrounded.
+      const DURATION_MS = 15 * 60 * 1000;
+      const panel = document.getElementById('timerPanel');
+      const fab = document.getElementById('timerLaunch');
+      const clock = document.getElementById('timerClock');
+      const progress = document.getElementById('timerProgress');
+      const startPause = document.getElementById('timerStartPause');
+      const notice = document.getElementById('timerNotice');
+      let remainingMs = DURATION_MS;
+      let deadline = null;
+      let ticker = null;
+      let audio = null;
+      let lastFocus = null;
+      function formatTime(ms) {
+        const secs = Math.ceil(Math.max(0, ms) / 1000);
+        return String(Math.floor(secs / 60)).padStart(2, '0') + ':' + String(secs % 60).padStart(2, '0');
+      }
+      function updateTimer() {
+        if (deadline !== null) remainingMs = Math.max(0, deadline - Date.now());
+        const text = formatTime(remainingMs);
+        clock.textContent = text;
+        clock.setAttribute('aria-label', '剩餘時間' + Math.floor(remainingMs/60000) + '分' + Math.ceil((remainingMs%60000)/1000) + '秒');
+        progress.style.width = (100 * remainingMs / DURATION_MS) + '%';
+        clock.classList.toggle('timeup', remainingMs === 0);
+        if (deadline !== null && remainingMs === 0) {
+          pauseTimer();
+          notice.textContent = '時間到！請依球證指示結束比賽。';
+          beep();
+        }
+      }
+      function pauseTimer() {
+        if (deadline !== null) remainingMs = Math.max(0, deadline - Date.now());
+        deadline = null;
+        if (ticker !== null) { clearInterval(ticker); ticker = null; }
+        startPause.textContent = '繼續';
+        updateTimer();
+      }
+      function beep() {
+        if (!audio) return;
+        try {
+          if (audio.state === 'suspended') audio.resume().catch(() => {});
+          const t = audio.currentTime + .02;
+          [0, .23].forEach((delta) => {
+            const oscillator = audio.createOscillator();
+            const gain = audio.createGain();
+            oscillator.type = 'sine'; oscillator.frequency.value = 880;
+            gain.gain.setValueAtTime(.0001, t + delta);
+            gain.gain.exponentialRampToValueAtTime(.12, t + delta + .012);
+            gain.gain.exponentialRampToValueAtTime(.0001, t + delta + .18);
+            oscillator.connect(gain); gain.connect(audio.destination);
+            oscillator.start(t + delta); oscillator.stop(t + delta + .19);
+          });
+        } catch (_) { /* Sound is optional. */ }
+      }
+      function openTimer(event) {
+        lastFocus = event && event.currentTarget;
+        panel.hidden = false;
+        fab.hidden = true;
+        fab.setAttribute('aria-expanded', 'true');
+        updateTimer();
+        startPause.focus();
+      }
+      function closeTimer() {
+        // Closing the panel does not stop a running match clock.
+        panel.hidden = true;
+        fab.hidden = false;
+        fab.setAttribute('aria-expanded', 'false');
+        if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+        else fab.focus();
+      }
+      fab.addEventListener('click', openTimer);
+      document.getElementById('heroTimer').addEventListener('click', openTimer);
+      document.getElementById('timerClose').addEventListener('click', closeTimer);
+      document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && !panel.hidden) closeTimer(); });
+      startPause.addEventListener('click', () => {
+        if (deadline !== null) { pauseTimer(); return; }
+        if (remainingMs <= 0) remainingMs = DURATION_MS;
+        if (!audio) {
+          try { const AudioContext = window.AudioContext || window.webkitAudioContext; if (AudioContext) audio = new AudioContext(); } catch (_) {}
+        }
+        if (audio && audio.state === 'suspended') audio.resume().catch(() => {});
+        deadline = Date.now() + remainingMs;
+        startPause.textContent = '暫停';
+        notice.textContent = '';
+        ticker = setInterval(updateTimer, 200);
+        updateTimer();
+      });
+      document.getElementById('timerReset').addEventListener('click', () => {
+        pauseTimer(); remainingMs = DURATION_MS; startPause.textContent = '開始'; notice.textContent = ''; updateTimer();
+      });
+      document.addEventListener('visibilitychange', updateTimer);
+      window.addEventListener('focus', updateTimer);
+
+
+      const roster = [["1A", "彭俊榮"], ["1A", "周孝仁"], ["1A", "黃承駿"], ["1A", "林俊穎"], ["1A", "楊金霖"], ["1B", "雷皓然"], ["2A", "陳梓健"], ["2A", "洪昊哲"], ["2A", "戴子銘"], ["2D", "羅浩謙"], ["2D", "黃思睿"], ["3B", "郭浩旋"], ["3C", "劉傳桸"], ["3D", "麥峻榮"], ["3D", "梅家豪"], ["3D", "周梓齊"], ["4B", "劉伯誠"], ["4D", "麥峻漙"], ["5A", "王森"], ["5A", "雷浩琪"], ["5A", "劉檸愷"], ["5B", "羅英龍"], ["5B", "許洛"], ["5B", "劉裕熙"], ["5D", "蔡銘鎧"], ["5D", "石𣿰林"], ["6D", "Rashy"], ["6D", "Eric"]];
+      const isGK=p=>['黃思睿','麥峻榮','王森','許洛'].includes(p[1]);
+      const letters=['A','B','C','D'];
+      const key='christmas-cup-2026-four-team-draw-v1';
+      let draw=null, locked=false;
+      const el=id=>document.getElementById(id);
+      function shuffle(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+      function createDraw(){
+        for(let attempt=0;attempt<10000;attempt++){
+          const templates=shuffle([[2,1,1,1,2,0],[2,1,1,1,2,0],[1,2,1,0,2,1],[1,1,2,0,2,1]]);
+          const pools=Array.from({length:6},(_,i)=>shuffle(roster.filter(p=>+p[0][0]===i+1)));
+          const candidate=templates.map(t=>t.flatMap((n,i)=>pools[i].splice(0,n)));
+          if(validDraw(candidate))return candidate;
+        }
+        throw new Error('未能產生有效分組，請重新抽籤。');
+      }
+      function validDraw(d){return Array.isArray(d)&&d.length===4&&d.every(t=>Array.isArray(t)&&t.length===7&&t.every(p=>Array.isArray(p)&&typeof p[0]==='string')&&t.filter(p=>+p[0][0]<=3).length===4&&t.filter(isGK).length===1&&[1,2,3].every(g=>t.some(p=>+p[0][0]===g))&&t.filter(p=>+p[0][0]===5).length===2)&&JSON.stringify(d.flat().map(p=>JSON.stringify(p)).sort())===JSON.stringify(roster.map(p=>JSON.stringify(p)).sort());}
+      function saveDraw(){try{localStorage.setItem(key,JSON.stringify({draw,locked}));return true;}catch(e){return false;}}
+      function renderDraw(){letters.forEach((l,i)=>{const ul=el('team'+l);ul.replaceChildren();if(!draw){const li=document.createElement('li');li.textContent='等待抽籤';ul.append(li);return;}draw[i].forEach(p=>{const li=document.createElement('li'),cl=document.createElement('b');cl.className='classcode';cl.textContent=p[0];li.append(cl,document.createTextNode(p[1]+(isGK(p)?' · GK':'')));ul.append(li);});});el('drawBtn').disabled=locked;el('drawBtn').textContent=draw?'重新抽籤':'開始抽籤';el('lockBtn').disabled=!draw;el('lockBtn').textContent=locked?'解除鎖定':'鎖定分組';el('copyBtn').disabled=!draw;el('printBtn').disabled=!draw;el('drawStatus').textContent=draw?(locked?'已鎖定分組 · 28人全數分配':'抽籤完成 · 28人全數分配 · 每隊4初中、3高中、1守門員'):'尚未抽籤。可在確認結果後鎖定。';}
+      try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&validDraw(saved.draw)){draw=saved.draw;locked=!!saved.locked;}}catch(e){}
+      el('drawBtn').onclick=()=>{if(locked)return;if(draw&&!confirm('重新抽籤會取代目前分組，是否繼續？'))return;try{draw=createDraw();}catch(e){el('drawStatus').textContent=e.message;return;}renderDraw();if(!saveDraw())el('drawStatus').textContent+='（瀏覽器無法儲存，請複製名單）';};
+      el('lockBtn').onclick=()=>{if(!draw)return;if(locked&&!confirm('確定解除鎖定？'))return;locked=!locked;renderDraw();if(!saveDraw())el('drawStatus').textContent+='（瀏覽器無法儲存）';};
+      el('copyBtn').onclick=async()=>{const t=draw.map((team,i)=>'TEAM '+letters[i]+'\n'+team.map(p=>p.join(' ')+(isGK(p)?' (GK)':'')).join('\n')).join('\n\n');try{await navigator.clipboard.writeText(t);el('drawStatus').textContent='已複製完整分組名單';}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy');}catch(_){}if(ok){a.remove();el('drawStatus').textContent='已複製完整分組名單';}else{a.style.width='100%';el('drawStatus').textContent='請手動複製下方名單';el('drawStatus').after(a);}}};
+      el('printBtn').onclick=()=>window.print();renderDraw();
+      const scoreKey='christmas-cup-four-team-results-v2';
+      const extraKey='christmas-cup-awards-v1'; let order=[], goals=[], mvp='', motm=['','','','']; try{const x=JSON.parse(localStorage.getItem(extraKey)||'{}');if(Array.isArray(x.order)&&x.order.length===4&&[...x.order].sort().join('')==='ABCD')order=x.order; if(Array.isArray(x.goals))goals=x.goals;if(typeof x.mvp==='string')mvp=x.mvp;if(Array.isArray(x.motm)&&x.motm.length===4)motm=x.motm;}catch(e){}
+      const blankScores=()=>Array.from({length:4},()=>({a:'',b:'',tie:''}));
+      let scores=Array.from({length:4},()=>({a:'',b:'',tie:''}));
+      try{const x=JSON.parse(localStorage.getItem(scoreKey)||'null');if(Array.isArray(x)&&x.length===4&&x.every(v=>v&&typeof v.a==='string'&&typeof v.b==='string'&&typeof v.tie==='string'))scores=x;}catch(e){}
+      const fixtureNames=['準決賽一','準決賽二','季軍戰','冠軍決賽'];
+      const root=el('results');
+      fixtureNames.forEach((name,i)=>{const card=document.createElement('article');card.className='fixture';card.innerHTML=`<div class="smallcap section-kicker">MATCH 0${i+1}</div><h3>${name}</h3><p id="matchLabel${i}"></p><div class="result-fields"><input id="ra${i}" type="number" min="0" max="99" step="1" aria-label="${name}左方入球" placeholder="—"><span>:</span><input id="rb${i}" type="number" min="0" max="99" step="1" aria-label="${name}右方入球" placeholder="—"><select id="rt${i}" aria-label="${name}打和決勝" hidden><option value="">決勝勝方</option><option value="a">左方勝</option><option value="b">右方勝</option></select></div>`;root.append(card);['a','b','t'].forEach(k=>{const f=el('r'+k+i);f.value=scores[i][k==='t'?'tie':k];f.addEventListener('change',()=>{if(i<2&& (goals.some(g=>g.match>=2)||motm[2]||motm[3])&&!confirm('修改準決賽會清除季軍戰及決賽的個人紀錄，繼續？')){renderResults();return;}if(i<2){goals=goals.filter(g=>g.match<2);motm[2]=motm[3]='';saveExtra();scores[2]={a:'',b:'',tie:''};scores[3]={a:'',b:'',tie:''};}scores[i][k==='t'?'tie':k]=f.value;if(k!=='t')scores[i].tie='';renderResults();persistScores();});});});
+      function winner(i,pair){const s=scores[i];if(!pair.every(Boolean)||!/^\d{1,2}$/.test(s.a)||!/^\d{1,2}$/.test(s.b))return null;return +s.a>+s.b?pair[0]:+s.a<+s.b?pair[1]:s.tie==='a'?pair[0]:s.tie==='b'?pair[1]:null;}
+      function getPairs(){const p1=order.length?order.slice(0,2):[null,null],p2=order.length?order.slice(2):[null,null];const w1=winner(0,p1),w2=winner(1,p2);return [p1,p2,[w1?p1.find(t=>t!==w1):null,w2?p2.find(t=>t!==w2):null],[w1,w2]];}
+      function renderResults(){const pairs=getPairs();pairs.forEach((pair,i)=>{el('matchLabel'+i).textContent=pair.map(p=>p?'TEAM '+p:'待定').join(' vs ');const ready=pair.every(Boolean),s=scores[i];el('ra'+i).value=s.a;el('rb'+i).value=s.b;el('rt'+i).value=s.tie;el('ra'+i).disabled=el('rb'+i).disabled=!ready;el('rt'+i).hidden=!(ready&&s.a!==''&&s.b!==''&&+s.a===+s.b);});const champ=winner(3,pairs[3]),third=winner(2,pairs[2]);el('champion').textContent=(champ?'冠軍：TEAM '+champ:'等待決賽賽果')+(third?' ｜ 季軍：TEAM '+third:'');renderExtras();}
+      function persistScores(){try{localStorage.setItem(scoreKey,JSON.stringify(scores));}catch(e){}}
+      el('resetResults').onclick=()=>{if(confirm('確定清除全部賽果？')){scores=blankScores();goals=[];motm=['','','',''];mvp='';saveExtra();renderResults();persistScores();}};
+      function saveExtra(){try{localStorage.setItem(extraKey,JSON.stringify({order,goals,mvp,motm}));return true;}catch(e){el('statStatus').textContent='無法本機儲存，請下載紀錄。';return false;}}
+      function options(node,items,placeholder,selected=''){node.replaceChildren(new Option(placeholder,''));items.forEach(p=>node.add(new Option(p[0]+' '+p[1],p[1])));node.value=selected;}
+      function playersFor(t){return draw&&t?draw[letters.indexOf(t)]:[];}
+      function renderExtras(){const pairs=getPairs();for(let i=0;i<2;i++){const t=order.length?pairs[i].map(x=>'TEAM '+x).join(' vs '):'待抽籤';el('fixture'+i).textContent=t;el('timeline'+i).textContent=t;}el('matchDraw').disabled=!locked;el('matchDraw').textContent=order.length?'重新抽籤對賽':'抽籤決定對賽';el('matchStatus').textContent=!locked?'請先鎖定球員分組。':order.length?'對賽已確定':'四隊隨機配對，準決賽勝方進入決賽。';const sel=el('statMatch'),old=sel.value;sel.replaceChildren();pairs.forEach((p,i)=>{if(p.every(Boolean))sel.add(new Option(fixtureNames[i]+' · '+p.join(' vs '),i));});if([...sel.options].some(o=>o.value===old))sel.value=old;renderPlayerControls();renderRank();}
+      function renderPlayerControls(){const i=Number(el('statMatch').value),pair=getPairs()[i]||[],players=el('statMatch').options.length?pair.flatMap(playersFor):[];options(el('scorer'),players,'選擇入球球員');options(el('assist'),[],'無助攻');options(el('motm'),players,'未選擇',motm[i]);options(el('mvp'),draw?draw.flat():[],'未選擇',mvp);el('addGoal').disabled=!players.length;el('mvpName').textContent=mvp||'尚未選出';}
+      function renderRank(){for(const [field,id] of [['scorer','goalRank'],['assist','assistRank']]){const counts={};goals.forEach(g=>{if(g[field])counts[g[field]]=(counts[g[field]]||0)+1;});const rows=Object.entries(counts).sort((a,b)=>b[1]-a[1]);el(id).replaceChildren();if(!rows.length)el(id).textContent='尚無紀錄';rows.forEach(([name,n])=>{const r=document.createElement('div');r.className='stat-row';r.textContent=name+' · '+n+(n===rows[0][1]?'（領先）':'');el(id).append(r);});}el('goalLog').replaceChildren();goals.forEach((g,i)=>{const r=document.createElement('div');r.className='stat-row';const t=document.createElement('span');t.textContent=fixtureNames[g.match]+' · '+g.scorer+(g.assist?' ／ 助攻 '+g.assist:'');const b=document.createElement('button');b.className='btn';b.textContent='刪除';b.onclick=()=>{if(confirm('刪除此入球紀錄？')){goals.splice(i,1);saveExtra();renderRank();}};r.append(t,b);el('goalLog').append(r);});}
+      el('matchDraw').onclick=()=>{if(!locked)return;if(order.length&&!confirm('重新抽籤會清除全部賽果及個人紀錄，繼續？'))return;order=shuffle(letters);scores=blankScores();goals=[];mvp='';motm=['','','',''];persistScores();saveExtra();renderResults();};
+      el('statMatch').onchange=renderPlayerControls;el('scorer').onchange=()=>{const name=el('scorer').value,team=draw?.find(t=>t.some(p=>p[1]===name))||[];options(el('assist'),team.filter(p=>p[1]!==name),'無助攻');};
+      el('addGoal').onclick=()=>{const match=Number(el('statMatch').value),scorer=el('scorer').value,assist=el('assist').value;if(!scorer){el('statStatus').textContent='請選擇入球球員';return;}goals.push({match,scorer,assist});el('statStatus').textContent='已新增入球紀錄';saveExtra();renderRank();};
+      el('mvp').onchange=()=>{mvp=el('mvp').value;el('mvpName').textContent=mvp||'尚未選出';saveExtra();};el('motm').onchange=()=>{motm[Number(el('statMatch').value)]=el('motm').value;saveExtra();};
+      el('exportStats').onclick=()=>{const blob=new Blob([JSON.stringify({draw,order,pairs:getPairs(),scores,goals,mvp,motm},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='christmas-cup-records.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
+      const oldDraw=el('drawBtn').onclick;el('drawBtn').onclick=()=>{const before=draw;if(order.length&&!confirm('重新分組將清除對賽、賽果及個人紀錄，繼續？'))return;oldDraw();if(draw!==before){order=[];scores=blankScores();goals=[];mvp='';motm=['','','',''];persistScores();saveExtra();renderResults();}};const oldLock=el('lockBtn').onclick;el('lockBtn').onclick=()=>{oldLock();renderResults();};renderResults();
+    })();
+</script>
+</body>
+</html>
